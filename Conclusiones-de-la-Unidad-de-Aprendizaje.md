@@ -16,6 +16,8 @@ Creo que a lo largo de este corto periodo de tiempo que he estudiado esta unidad
 
 ## Iván Barrios Pérez
 
+Durante la trayectoria en esta unidad de aprendizaje he podido desarrollar habilidades y adquirir nuevas técnicas ya sea de programación y para el proceso de desarrollo de software, he aprendido a realizar documentación apropiada durante el proceso del mismo, siguiendo un proceso en la que cada una de sus etapas es bien identificada y que me puede ayudar en una vida profesional. De igual forma, el hecho de utilizar las distintas herramientas que se me fueron presentando y que fueron ayudando a agilizar el proceso de desarrollo, me brindan mas posibilidades en una vida futura.
+
 ***
 ***
 
