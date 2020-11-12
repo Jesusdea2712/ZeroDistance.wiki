@@ -4,4 +4,12 @@
 ![](https://i.ibb.co/vw8nb4f/Captura-de-pantalla-617.png)
 ![](https://i.ibb.co/Xz2B3Fc/Captura-de-pantalla-618.png)
 ![](https://i.ibb.co/WzhbhJF/Captura-de-pantalla-619.png)
-https://i.ibb.co/N2MjfSg/Captura-de-pantalla-620.png
+![](https://i.ibb.co/N2MjfSg/Captura-de-pantalla-620.png)
+![](https://i.ibb.co/ChPKCnx/Captura-de-pantalla-622.png)
+![](https://i.ibb.co/Q6NcMsB/Captura-de-pantalla-621.png)
+![](https://i.ibb.co/N92LLPK/Captura-de-pantalla-626.png)
+![](https://i.ibb.co/7QdKH0W/Captura-de-pantalla-625.png)
+![](https://i.ibb.co/5G973jC/Captura-de-pantalla-624.png)
+![](https://i.ibb.co/0GnX97h/Captura-de-pantalla-623.png)
+
+
