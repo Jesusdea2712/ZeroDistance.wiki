@@ -9,8 +9,7 @@ Los usuarios principales serán los familiares y demás personas íntimas del pa
 
 ### Indice
 * [Requerimientos de Usuario](https://github.com/Jesusdea2712/ZeroDistance/wiki/Requerimientos-de-usuario)
-* [Cronograma de trabajo](https://github.com/Jesusdea2712/ZeroDistance/wiki/Cronograma-de-trabajo)
-*Cronograma de trabajo
+* [Cronograma de trabajo](https://github.com/Jesusdea2712/ZeroDistance/wiki/Cronograma-de-trabajo) 
 * EDT
 * [Integrantes](https://github.com/Jesusdea2712/ZeroDistance/wiki/Integrantes)
 * Conclusiones de la Unidad de Aprendizaje 
