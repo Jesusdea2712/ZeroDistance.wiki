@@ -12,5 +12,5 @@ Los usuarios principales serán los familiares y demás personas íntimas del pa
 * [Cronograma de trabajo](https://github.com/Jesusdea2712/ZeroDistance/wiki/Cronograma-de-trabajo)
 *Cronograma de trabajo
 * EDT
-* Integrantes
+* [Integrantes](https://github.com/Jesusdea2712/ZeroDistance/wiki/Integrantes)
 * Conclusiones de la Unidad de Aprendizaje 
