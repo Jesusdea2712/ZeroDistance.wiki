@@ -11,6 +11,7 @@ Creo que a lo largo de este corto periodo de tiempo que he estudiado esta unidad
 
 ## Jesús de Atocha Tello Medina
 
+Esta unidad de aprenndizaje me ha permitido aprender y mejorar habilidades, me ha sido fundamental ya que me ha permitido desarrollar proyectos con mucho mas profesionalismo y a su vez conocer un gran numero de herramientas que lo facilitan, con lo que me queda la mentalidad de seguir aprendiendo y conociendo mas herramientas que en un futuro puedan serme muy utilies. Tambien es importante mencionar que tuve la oportunidad de hacer la documentación de manera colaborativa con mis compañeros, dandome un enfoque mas apropiado cuando salga a trabajar en alguna empresa y por obligación tenga que desenvolverme en un equipo de desarrollo. 
 ***
 ***
 
